@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/Sections/PageHeader.astro";
+
+const images = [
+  "/uploads/galleries/DSC_0163.jpeg",
+  "/uploads/galleries/DSC_0165.jpeg",
+  "/uploads/galleries/DSC_0166.jpeg",
+  "/uploads/galleries/DSC_0188.jpeg",
+  "/uploads/galleries/DSC_0192.jpeg",
+  "/uploads/galleries/DSC_0199.jpeg",
+  "/uploads/galleries/DSC_0203.jpeg",
+  "/uploads/galleries/DSC_0219.jpeg",
+  "/uploads/galleries/DSC_0251.jpeg"
+];
+---
+
+<BaseLayout 
+  title="Galerie | POUR LES ENFANTS DU VIETNAM" 
+  description="Notre galerie de photos des enfants en bas âge et de nos actions dans les régions pauvres du Vietnam."
+>
+  <PageHeader 
+    title="La Galerie" 
+    subtitle="Quelques images de nos projets, des écoles, et des enfants que nous soutenons grâce à vous." 
+  />
+
+  <section class="py-16 bg-gray-50">
+    <div class="container font-sans">
+      <div class="mb-12 text-center max-w-2xl mx-auto">
+        <p class="text-xl text-gray-600 leading-relaxed">
+          Explorez en images l'impact de vos dons et parrainages sur le quotidien des enfants des régions montagneuses et des villages de pêcheurs au centre du Vietnam.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {images.map((src) => (
+          <div class="overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all group h-80 bg-white p-2">
+            <img 
+              src={src} 
+              alt="Photo des enfants au Vietnam" 
+              class="w-full h-full object-cover rounded-lg transform group-hover:scale-105 transition-transform duration-700" 
+              loading="lazy"
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

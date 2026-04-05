@@ -1,0 +1,50 @@
+---
+import Button from "../UI/Button.astro";
+
+export interface Props {
+  showViewAll?: boolean;
+}
+
+const { showViewAll = true } = Astro.props;
+
+const previewImages = [
+  "/uploads/galleries/DSC_0163.jpeg",
+  "/uploads/galleries/DSC_0165.jpeg",
+  "/uploads/galleries/DSC_0166.jpeg",
+  "/uploads/galleries/DSC_0188.jpeg",
+  "/uploads/galleries/DSC_0192.jpeg",
+  "/uploads/galleries/DSC_0199.jpeg"
+];
+---
+
+<section class="py-16 bg-white">
+  <div class="container">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-primary-800">Galerie Photos</h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Découvrez nos actions et les sourires des enfants que nous soutenons au Vietnam.
+      </p>
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      {previewImages.map((src) => (
+        <div class="overflow-hidden rounded-xl shadow-sm hover:shadow-lg transition-shadow group h-72 border border-gray-100">
+          <img 
+            src={src} 
+            alt="Galerie Pour Les Enfants Du Vietnam" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+            loading="lazy"
+          />
+        </div>
+      ))}
+    </div>
+    
+    {showViewAll && (
+      <div class="mt-12 text-center">
+        <Button href="/galerie" variant="outline">
+          Voir Toutes Les Photos
+        </Button>
+      </div>
+    )}
+  </div>
+</section>

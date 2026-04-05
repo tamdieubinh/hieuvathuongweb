@@ -1,0 +1,55 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/Sections/PageHeader.astro";
+import Button from "../components/UI/Button.astro";
+---
+
+<BaseLayout
+  title="Action | POUR LES ENFANTS DU VIETNAM"
+  description="L'action de notre association s'inscrit dans le soutien et le parrainage des enfants du Vietnam."
+>
+  <PageHeader 
+    title="Notre Action" 
+    subtitle="Agir pour les enfants du Vietnam. Ce qui compte n'est pas la valeur de ce que l'on donne, mais l'amour qui imprègne le geste." 
+  />
+
+  <section class="py-16 bg-white">
+    <div class="container font-sans text-gray-800 leading-relaxed max-w-4xl mx-auto">
+      <div class="prose prose-lg mx-auto">
+        <h2 class="text-3xl font-bold mb-6 text-primary-800">Cette association est née d’un triple constat :</h2>
+        <ul class="list-disc pl-6 mb-8 space-y-2 text-lg">
+          <li>De nombreux enfants souffrent terriblement au Vietnam actuellement.</li>
+          <li>Des personnes dévouées et compétentes font tout leur possible sur place pour prévenir et soulager toutes ces souffrances depuis de nombreuses années, avec succès.</li>
+          <li>Un grand nombre de personnes généreuses sont prêtes à contribuer à soulager les souffrances de ces enfants.</li>
+        </ul>
+        <p class="mb-8">
+          En conséquence, avec l’accord du Vénérable Thich Nhat Hanh (nominé par le Dr Martin Luther King pour le prix Nobel de la Paix, auteur de nombreux ouvrages) et de Soeur Chan Khong, initiateurs de ce travail social au Vietnam, nous avons fondé une association dont l’unique but est de soutenir leurs engagements pour prévenir, soulager les souffrances et nourrir le bien-être.
+        </p>
+
+        <h2 class="text-3xl font-bold mb-6 text-primary-800">L’Ecole de la Jeunesse pour le Service Social</h2>
+        <p class="mb-4">
+          L’Ecole de la Jeunesse pour le Service Social a été fondée en 1965 par le Vénérable Thich Nhat Hanh, afin de former des jeunes pour prévenir et alléger les souffrances, nourrir le bien-être et la joie, sans aucune discrimination. Formés à une approche globale, et à la pratique de l’écoute attentive, ces jeunes sont ensuite envoyés dans les villages pour soutenir les communautés les plus pauvres. Grâce à cette formation spécifique, les programmes de développement communautaire ont connu de nombreux succès dans tout le pays.
+        </p>
+        <p class="mb-8">
+          Plus de 1000 classes ont ainsi été créées du Nord au Sud, mais nous n’avons pas encore fait assez d’effort pour le Centre et le Nord du pays où certaines régions sont laissées pour compte.
+        </p>
+
+        <div class="bg-primary-50 p-6 rounded-xl border border-primary-100 mb-12 shadow-sm">
+          <p class="text-primary-800 text-lg">
+            Pour une information précise et très détaillée, nous vous recommandons de lire le très beau témoignage de Soeur Chân Không, le livre <a href="http://www.amazon.fr/force-lamour-Soeur-Ch%C3%A2n-Kh%C3%B4ng/dp/2226183086" target="_blank" rel="noopener noreferrer" class="underline hover:text-primary-600 font-bold">La Force de l’amour</a>, publié aux éditions la table ronde.
+          </p>
+        </div>
+
+      </div>
+      
+      <div class="text-center mt-12 bg-gray-50 p-8 rounded-xl border border-gray-100">
+        <h3 class="text-3xl font-bold mb-4 text-primary-800">Aidez-nous à agir</h3>
+        <p class="mb-8 text-lg">Soutenez nos actions et devenez parrain ou marraine d'un ou plusieurs enfants merveilleux.</p>
+        <Button href="/pour-les-enfants-du-vietnam">
+          Découvrir comment nous aider
+        </Button>
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>

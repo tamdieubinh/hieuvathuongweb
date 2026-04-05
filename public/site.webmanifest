@@ -1,14 +1,14 @@
 {
-    "name": "Church Name",
-    "short_name": "Church Name",
+    "name": "L'association POUR LES ENFANTS DU VIETNAM",
+    "short_name": "POUR LES ENFANTS DU VIETNAM",
     "icons": [
         {
-            "src": "/android-chrome-192x192.png",
+            "src": "/logo_enfants_simple.png",
             "sizes": "192x192",
             "type": "image/png"
         },
         {
-            "src": "/android-chrome-512x512.png",
+            "src": "/logo_enfants_simple.png",
             "sizes": "512x512",
             "type": "image/png"
         }
