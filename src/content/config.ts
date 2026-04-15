@@ -31,7 +31,7 @@ const eventsCollection = defineCollection({
   }),
 });
 
-const sermonsCollection = defineCollection({
+const projetsCollection = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
@@ -42,18 +42,18 @@ const sermonsCollection = defineCollection({
     scripture: z.string().optional(),
     audioUrl: z.string().url().optional(),
     videoUrl: z.string().url().optional(),
-    image: z.string().startsWith('/uploads/sermons/').optional(), // Thumbnail
+    image: z.string().startsWith('/uploads/projets/').optional(), // Thumbnail
     summary: z.string().optional(),
     tags: z.array(z.string()).optional(),
     draft: z.boolean().default(false),
   }),
 });
 
-const ministriesCollection = defineCollection({
+const actionsCollection = defineCollection({
   type: 'content',
   schema: z.object({
     name: z.string(),
-    logo: z.string().startsWith('/uploads/ministries/').optional(),
+    logo: z.string().startsWith('/uploads/actions/').optional(),
     summary: z.string(),
     coordinator: z.string().optional(),
     contact: z.string().optional(), // Email or text
@@ -70,7 +70,7 @@ const blogCollection = defineCollection({
     slug: z.string().optional(),
     pubDate: z.date(),
     description: z.string(), // Short description for previews
-    author: z.string().default("Church Staff"),
+    author: z.string().default("Equipe"),
     image: z.object({
       url: z.string().startsWith('/uploads/blog/'),
       alt: z.string()
@@ -90,8 +90,8 @@ const siteInfoCollection = defineCollection({
 export const collections = {
   staff: staffCollection,
   events: eventsCollection,
-  sermons: sermonsCollection,
-  ministries: ministriesCollection,
+  projets: projetsCollection,
+  actions: actionsCollection,
   blog: blogCollection,
   siteInfo: siteInfoCollection,
 };

@@ -24,8 +24,8 @@ const {
 // Get the canonical URL
 const canonicalURL = canonicalUrl || new URL(Astro.url.pathname, Astro.site);
 
-// Get Church address and contact info (would come from site config in a real implementation)
-const churchInfo = {
+// Get Organization address and contact info (would come from site config in a real implementation)
+const orgInfo = {
   name: "POUR LES ENFANTS DU VIETNAM",
   address: {
     streetAddress: "13 Martineau",
@@ -61,23 +61,23 @@ const churchInfo = {
 <meta property="twitter:image" content={new URL(image.url, Astro.site)} />
 <meta property="twitter:image:alt" content={image.alt} />
 
-<!-- JSON-LD Schema for Church -->
+<!-- JSON-LD Schema for Organization -->
 <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Church",
-    "name": "${churchInfo.name}",
+    "@type": "Organization",
+    "name": "${orgInfo.name}",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "${churchInfo.address.streetAddress}",
-      "addressLocality": "${churchInfo.address.addressLocality}",
-      "addressRegion": "${churchInfo.address.addressRegion}",
-      "postalCode": "${churchInfo.address.postalCode}",
-      "addressCountry": "${churchInfo.address.addressCountry}"
+      "streetAddress": "${orgInfo.address.streetAddress}",
+      "addressLocality": "${orgInfo.address.addressLocality}",
+      "addressRegion": "${orgInfo.address.addressRegion}",
+      "postalCode": "${orgInfo.address.postalCode}",
+      "addressCountry": "${orgInfo.address.addressCountry}"
     },
-    "telephone": "${churchInfo.telephone}",
-    "email": "${churchInfo.email}",
-    "url": "${churchInfo.url}"
+    "telephone": "${orgInfo.telephone}",
+    "email": "${orgInfo.email}",
+    "url": "${orgInfo.url}"
   }
 </script>
 
@@ -92,7 +92,7 @@ const churchInfo = {
         "description": "${description}",
         "publisher": {
           "@type": "Organization",
-          "name": "${churchInfo.name}",
+          "name": "${orgInfo.name}",
           "logo": {
             "@type": "ImageObject",
             "url": "${new URL("/uploads/logo_enfants_simple.png", Astro.site)}"

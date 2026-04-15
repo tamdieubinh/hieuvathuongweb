@@ -1,0 +1,35 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/Sections/PageHeader.astro";
+import Button from "../components/UI/Button.astro";
+---
+
+<BaseLayout
+  title="Aider - POUR LES ENFANTS DU VIETNAM"
+  description="Soutenir un avenir. Avec 1 euro pour chaque enfant, pour un jour..."
+>
+  <PageHeader 
+    title="Aider" 
+    subtitle="1 Euro c'est le soin d'un enfant pour toute une journée"
+    backgroundImage="https://images.unsplash.com/photo-1542810634-71277d95dc8a?w=1920&h=600&fit=crop&crop=center"
+  />
+  
+  <section class="py-16">
+    <div class="container">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center">Offrir un repas, Soutenir un avenir</h2>
+        <p class="text-xl text-gray-700 mb-8">
+           Nous vous demandons de nous soutenir dans la compréhension et l’amour en parrainant 1 enfant et/ou sa classe. Avec 1 euro pour chaque enfant, pour un jour, nous pouvons ensemble lui offrir son déjeuner, son goûter et sa journée d’école. Car malheureusement les écoles maternelles sont payantes au Vietnam ! Sans notre aide, les enfants seront laissés à eux-mêmes.
+        </p>
+        <p class="text-xl text-gray-700 mb-8">
+          Leurs parents démunis apportent leur contribution quotidienne en apportant 1 kilo de riz.
+        </p>
+        <div class="text-center">
+            <Button href="/contact" variant="primary" size="lg">
+              Contactez-nous pour parrainer
+            </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
